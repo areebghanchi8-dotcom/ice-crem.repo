@@ -1,0 +1,105 @@
+.heading{
+    text-align: center;
+    color: pink;
+    font-weight: 800;
+}
+#menu-parent{
+     display: flex;
+    justify-content: center;
+}
+h1{
+    text-align: center;
+    color: rgb(177, 5, 5);
+}
+.menu1{
+    width: 25%;
+    background-color: rgb(221, 162, 172);
+    height: 600px;
+    max-height: 700px;
+    color: white;
+    margin-left: 90px;
+    margin-top: 190px;
+    border-radius: 25px;
+     font-family: "Roboto", sans-serif;
+     justify-content: center;
+ 
+}
+.menu1>h2 ,p{
+    text-align: center;
+}
+.menu1>h2 {
+    text-transform: uppercase;
+}
+.menu1>img{
+    margin-top: -180px;
+    margin-left: -2px;
+    position: relative;
+}
+.fonts>img{
+    font-display: auto;
+}
+.menu2{
+     width: 25%;
+    background-color: rgba(218, 202, 153, 0.842);
+    height: 600px;
+    max-height: 700px;
+    color: white;
+    margin-left: 90px;
+    margin-top: 190px;
+    border-radius: 25px;
+     font-family: "Roboto", sans-serif;
+     justify-content: center;
+}
+.menu2>h2 ,p{
+    text-align: center;
+}
+.menu2>h2 {
+    text-transform: uppercase;
+}
+.menu2>img{
+    margin-top: -180px;
+    margin-left: -2px;
+    position: relative;
+}
+.fonts>img{
+    font-display: auto;
+}
+.menu3{
+     width: 25%;
+    background-color: rgb(179, 238, 161);
+    height: 600px;
+    max-height: 700px;
+    color: white;
+    margin-left: 90px;
+    margin-top: 190px;
+    border-radius: 25px;
+     font-family: "Roboto", sans-serif;
+     justify-content: center;
+}
+.menu3>h2 ,p{
+    text-align: center;
+}
+.menu3>h2 {
+    text-transform: uppercase;
+}
+.menu3>img{
+    margin-top: -180px;
+    margin-left: -2px;
+    position: relative;
+}
+.fonts>img{
+    font-display: auto;
+}
+p{
+    font-size: 22px;
+}
+.fonts{
+    background-color: white;
+    width: 50px;
+    height: 36px;
+    border-radius: 100%;
+    color: rgb(197, 9, 9);
+    margin-left: 132px;
+    padding-top: 10px;
+    margin-top: 45px;
+}
